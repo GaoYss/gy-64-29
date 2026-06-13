@@ -55,3 +55,14 @@ export const inspectionFields = [
   { name: "result", label: "Result", type: "select", options: ["pending", "passed", "整改", "failed"] },
   { name: "issues", label: "Issues", type: "textarea" },
 ];
+
+export const followupFields = [
+  { name: "project_id", label: "Project ID", type: "number" },
+  { name: "project_name", label: "Project", type: "text" },
+  { name: "customer_name", label: "Customer", type: "text" },
+  { name: "rating", label: "Rating (1-5)", type: "number" },
+  { name: "problem_category", label: "Problem category", type: "select", options: ["none", "quality", "schedule", "detail", "communication", "other"] },
+  { name: "reviewer", label: "Reviewer", type: "text" },
+  { name: "review_date", label: "Review date", type: "date" },
+  { name: "content", label: "Feedback", type: "textarea" },
+];

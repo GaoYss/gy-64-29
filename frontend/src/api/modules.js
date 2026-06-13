@@ -33,3 +33,9 @@ export const inspectionApi = {
   create: (payload) => api.post("/inspections", payload),
   update: (id, payload) => api.patch(`/inspections/${id}`, payload),
 };
+
+export const followupApi = {
+  list: () => api.get("/followups"),
+  create: (payload) => api.post("/followups", payload),
+  update: (id, payload) => api.patch(`/followups/${id}`, payload),
+};

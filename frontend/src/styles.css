@@ -364,9 +364,33 @@ td {
 .status-delivered,
 .status-completed,
 .status-signed,
-.status-accepted {
+.status-accepted,
+.status-none {
   background: #dcfce7;
   color: #166534;
+}
+
+.rating-stars {
+  color: #d97706;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+
+.status-quality {
+  background: #fee2e2;
+  color: #a52828;
+}
+
+.status-schedule,
+.status-communication {
+  background: #fff1cf;
+  color: #8a5b00;
+}
+
+.status-detail,
+.status-other {
+  background: #e0e7ff;
+  color: #3730a3;
 }
 
 .progress-cell {

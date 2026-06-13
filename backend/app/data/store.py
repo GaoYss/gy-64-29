@@ -13,6 +13,7 @@ class InMemoryStore:
             "projects": count(4),
             "procurements": count(4),
             "inspections": count(4),
+            "followups": count(4),
         }
         self.customers: list[dict[str, Any]] = [
             {
@@ -196,6 +197,41 @@ class InMemoryStore:
                 "inspector": "Mo",
                 "result": "整改",
                 "issues": "One cabinet door gap exceeds tolerance.",
+            },
+        ]
+        self.followups: list[dict[str, Any]] = [
+            {
+                "id": 1,
+                "project_id": 3,
+                "project_name": "Harbor Loft",
+                "customer_name": "Zhao Lei",
+                "rating": 5,
+                "problem_category": "none",
+                "content": "Very satisfied with the overall quality and timeline.",
+                "reviewer": "Tang",
+                "review_date": str(today - timedelta(days=1)),
+            },
+            {
+                "id": 2,
+                "project_id": 2,
+                "project_name": "Central Park Apartment",
+                "customer_name": "Sun Jie",
+                "rating": 3,
+                "problem_category": "schedule",
+                "content": "Waterproofing rework delayed the schedule by a week.",
+                "reviewer": "Zhou",
+                "review_date": str(today),
+            },
+            {
+                "id": 3,
+                "project_id": 1,
+                "project_name": "North Star Residence Renovation",
+                "customer_name": "Liu Fang",
+                "rating": 4,
+                "problem_category": "detail",
+                "content": "Minor wall paint touch-ups needed in the bedroom.",
+                "reviewer": "Mia",
+                "review_date": str(today),
             },
         ]
 

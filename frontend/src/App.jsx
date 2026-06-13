@@ -6,6 +6,7 @@ import { MODULES } from "./modules/navigation.js";
 import { AppointmentsPage } from "./pages/AppointmentsPage.jsx";
 import { CustomersPage } from "./pages/CustomersPage.jsx";
 import { DashboardPage } from "./pages/DashboardPage.jsx";
+import { FollowupsPage } from "./pages/FollowupsPage.jsx";
 import { InspectionsPage } from "./pages/InspectionsPage.jsx";
 import { ProcurementPage } from "./pages/ProcurementPage.jsx";
 import { ProjectsPage } from "./pages/ProjectsPage.jsx";
@@ -17,6 +18,7 @@ const pages = {
   projects: ProjectsPage,
   procurement: ProcurementPage,
   inspections: InspectionsPage,
+  followups: FollowupsPage,
 };
 
 export default function App() {
